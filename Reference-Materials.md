@@ -7,4 +7,4 @@
 
 
 ##### Patterns
-> http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
+* http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
