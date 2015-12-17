@@ -4,7 +4,7 @@
 
 
 ##### Websites
-
+* [Craft Yarn Council of America](http://www.craftyarncouncil.com/standards.html)
 
 ##### Patterns
 * http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
