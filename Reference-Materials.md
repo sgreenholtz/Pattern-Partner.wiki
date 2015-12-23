@@ -8,3 +8,4 @@
 
 ##### Patterns
 * http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
+* http://crafts.tutsplus.com/tutorials/crochet-fundamentals-how-to-make-a-basic-granny-square--craft-11074
