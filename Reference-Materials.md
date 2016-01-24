@@ -11,5 +11,5 @@
 * [Read HTML from URL] (http://blog.codehangover.com/read-html-with-java-then-7-fun-things-to-do-to-it/)
 
 ##### Patterns
-* http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
-* http://crafts.tutsplus.com/tutorials/crochet-fundamentals-how-to-make-a-basic-granny-square--craft-11074
+* [Earbud Pouch by Mary Keenan Knits] (http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf)
+* [Basic Granny Square] (http://crafts.tutsplus.com/tutorials/crochet-fundamentals-how-to-make-a-basic-granny-square--craft-11074)
