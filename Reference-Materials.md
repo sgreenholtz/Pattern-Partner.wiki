@@ -7,11 +7,8 @@
 * [Craft Yarn Council of America](http://www.craftyarncouncil.com/standards.html)
 
 ##### Programming Website
-###### PDF Reading
 * [PDF Box from Apache] (https://pdfbox.apache.org)
-* http://stackoverflow.com/questions/16891792/how-to-read-pdf-file-and-write-it-to-outputstream
-* http://asprise.com/product/javapdf/
-* http://www.gnostice.com/nl_article.asp?id=101&t=How_to_Read_and_Write_PDF_Files_in_Java
+* [Read HTML from URL] (http://blog.codehangover.com/read-html-with-java-then-7-fun-things-to-do-to-it/)
 
 ##### Patterns
 * http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
