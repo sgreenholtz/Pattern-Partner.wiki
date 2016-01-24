@@ -11,6 +11,8 @@
 * [Read HTML from URL] (http://blog.codehangover.com/read-html-with-java-then-7-fun-things-to-do-to-it/)
 * [CyberNeko HTML Parser] (http://nekohtml.sourceforge.net/)
 * [HTML Parser] (http://htmlparser.sourceforge.net/)
+* [Cave of Programming: Java File Reading and Writing] (https://www.caveofprogramming.com/java/java-file-reading-and-writing-files-in-java.html)
+* [Stack Overflow: Read/Write XML Files in Java] (http://stackoverflow.com/questions/7373567/java-how-to-read-and-write-xml-files)
 
 ##### Patterns
 * [Earbud Pouch by Mary Keenan Knits] (http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf)
