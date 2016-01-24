@@ -1,7 +1,7 @@
 #### Here are all the reference materials I used for this project.
 
 ##### Books
-
+* _Head First Java_ by Kathy Sierra and Bert Bates
 
 ##### Craft Websites
 * [Craft Yarn Council of America](http://www.craftyarncouncil.com/standards.html)
