@@ -3,8 +3,15 @@
 ##### Books
 
 
-##### Websites
+##### Craft Websites
 * [Craft Yarn Council of America](http://www.craftyarncouncil.com/standards.html)
+
+##### Programming Website
+####### PDF Reading
+* http://java-source.net/open-source/pdf-libraries
+* http://stackoverflow.com/questions/16891792/how-to-read-pdf-file-and-write-it-to-outputstream
+* http://asprise.com/product/javapdf/
+* http://www.gnostice.com/nl_article.asp?id=101&t=How_to_Read_and_Write_PDF_Files_in_Java
 
 ##### Patterns
 * http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf
