@@ -4,3 +4,4 @@
 - 12/17/15: 30 mins finished going through the chart and added a few extra stitches.
 - 12/23/15: 30 mins finished crochet chart first draft, 30 mins coding the granny square sample pattern
 - 01/24/16: 30 mins researching reference websites for future parts of the application
+- 01/26/16: 30 mins laying out draft development timeline
