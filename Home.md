@@ -1,6 +1,6 @@
 Welcome to the Pattern-Partner wiki!
 
 
-![](blob:https%3A//drive.google.com/46e884b1-8001-4ace-80f2-3de933508d45)
+![](https://farm2.staticflickr.com/1615/24597005772_dc1b4e4592_b.jpg)
 
-![](blob:https%3A//drive.google.com/5377b96d-8100-43e7-bc86-ee082522d486)
+![](https://farm2.staticflickr.com/1547/24086628864_bc4a824f6a_b.jpg)
