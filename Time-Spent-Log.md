@@ -7,4 +7,4 @@
 - 01/26/16: 30 mins laying out draft development timeline
 - 01/30/16: 3 hours setting up Intellij, UI mock up
 - 01/31/16: 15 minutes planning first iteration, 1 hour writing code for first iteration
-- 02/02/16: 7:30
+- 02/02/16: 7:30-8pm, 8:40
