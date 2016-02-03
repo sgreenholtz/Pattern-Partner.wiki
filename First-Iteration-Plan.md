@@ -2,8 +2,9 @@
 1. Library directory created if not already existing
 2. User chooses file they want to add
 3. User gives name for new file
-4. File is copied to new file with new line before the word "row"
-5. New file saved to library location
+4. File is copied to new file with record separator before the row delimiter (given)
+5. User previews file and makes any changes
+6. New file saved to library location
 
 ### Sample Classes Needed
 - class to communicate on the command line to user, similar to InputHelper
