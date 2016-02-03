@@ -18,6 +18,7 @@
 ##### Patterns
 * [Earbud Pouch by Mary Keenan Knits] (http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf)
 * [Basic Granny Square] (http://crafts.tutsplus.com/tutorials/crochet-fundamentals-how-to-make-a-basic-granny-square--craft-11074)
+* [Grandmother's Favorite Dishcloth] (https://web.archive.org/web/20140830015947/http://www.groupepp.com/dishbout/kpatterns/grfavorite.html)
 
 ##### Other
 * [HTC One Template for UI] (http://davinci1993.deviantart.com/art/HTC-One-PSD-PNG-ICO-ICNS-365754005)
