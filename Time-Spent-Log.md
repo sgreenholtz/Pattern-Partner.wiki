@@ -8,3 +8,4 @@
 - 01/30/16: 3 hours setting up Intellij, UI mock up
 - 01/31/16: 15 minutes planning first iteration, 1 hour writing code for first iteration
 - 02/02/16: 2 hours building read/write for .txt files. 30 mins creating preview/update code
+- 02/07/16: 1 hour finishing the file edit-and-preview code
