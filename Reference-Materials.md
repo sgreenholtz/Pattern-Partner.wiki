@@ -22,3 +22,4 @@
 
 ##### Other
 * [HTC One Template for UI] (http://davinci1993.deviantart.com/art/HTC-One-PSD-PNG-ICO-ICNS-365754005)
+* [JDBC Tutorial Videos from luv2code] (http://goo.gl/crT4nS)
