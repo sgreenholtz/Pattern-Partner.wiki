@@ -14,6 +14,7 @@
 * [Cave of Programming: Java File Reading and Writing] (https://www.caveofprogramming.com/java/java-file-reading-and-writing-files-in-java.html)
 * [Stack Overflow: Read/Write XML Files in Java] (http://stackoverflow.com/questions/7373567/java-how-to-read-and-write-xml-files)
 * [Oracle Java I/O] (http://docs.oracle.com/javase/tutorial/essential/io/file.html)
+* [Stack Overflow: Adding Connector/J in Intellij] (http://stackoverflow.com/questions/854264/how-to-add-directory-to-classpath-in-an-application-run-profile-in-intellij-idea#24843914)
 
 ##### Patterns
 * [Earbud Pouch by Mary Keenan Knits] (http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf)
