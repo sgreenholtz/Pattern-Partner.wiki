@@ -10,4 +10,4 @@
 - 02/02/16: 2 hours building read/write for .txt files. 30 mins creating preview/update code
 - 02/07/16: 1 hour finishing the file edit-and-preview code
 - 02/09/16: 1:45 Installing MySql and writing a demo program to create a database connection. 50 mins writing sample code for core SQL functions (Select, Update, Insert, Create Table)
-- 02/12/16: 30 mins setting up database structure in MySql
+- 02/12/16: 30 mins setting up database structure in MySQL. 1 hour reconfiguring code implementation to work with database 
