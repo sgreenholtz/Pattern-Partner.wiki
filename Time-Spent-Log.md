@@ -12,4 +12,4 @@
 - 02/09/16: 1:45 Installing MySql and writing a demo program to create a database connection. 50 mins writing sample code for core SQL functions (Select, Update, Insert, Create Table)
 - 02/12/16: 30 mins setting up database structure in MySQL. 1 hour reconfiguring code implementation to work with database 
 - 02/13/16: 2:30 Finishing pattern set up and preview for upload into database.
-- 02/14/16: 9:30
+- 02/14/16: 2:30 Working on database upload code.
