@@ -3,7 +3,7 @@ Week | Done | Goals
 1/25 | Y | Finalize and sign Honors contract
 2/01 | Y | Download IDE; Draft weekly development goals; Mock-up UI 
 2/08 | Y | Code to read in a txt file and save to a library folder and write a txt file breaking out rows
-2/15 | N | Set up database
+2/15 | Y | Set up database
 2/22 | N | Integrate PDF reading library to read in a PDF and write out a clean txt file
 2/29 | N | Code to display the txt file to user (user interface)
 3/07 | N | Code for user interface version of loading in a new PDF file
