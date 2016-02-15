@@ -4,10 +4,11 @@ Week | Done | Goals
 2/01 | Y | Download IDE; Draft weekly development goals; Mock-up UI 
 2/08 | Y | Code to read in a txt file and save to a library folder and write a txt file breaking out rows
 2/15 | Y | Set up database
-2/22 | N | Integrate PDF reading library to read in a PDF and write out a clean txt file
+2/22 | N | Code for user interface version of loading in a file
 2/29 | N | Code to display the txt file to user (user interface)
-3/07 | N | Code for user interface version of loading in a new PDF file
-3/14 | N | Code for user interface of choosing a file from the library
+2/29 | N | Code for handling image retrieval and saving
+3/07 | N | Code for user interface of choosing a file from the library
+3/14 | N | Integrate PDF reading library to read in a PDF and write out a clean txt file
 3/21 | N | Set up web server; Deploy application on server
 3/28 | N | Code for saving and highlighting current row
 4/04 | N | Code for repeat counter widget
