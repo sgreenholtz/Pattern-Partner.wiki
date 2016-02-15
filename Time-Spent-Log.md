@@ -10,3 +10,4 @@
 - 02/12/16: 30 mins setting up database structure in MySQL. 1 hour reconfiguring code implementation to work with database 
 - 02/13/16: 2:30 Finishing pattern set up and preview for upload into database.
 - 02/14/16: 5 hours Working on database upload code.
+- 02/15/16: 15 mins creating login/register screens and learning about Servlets.
