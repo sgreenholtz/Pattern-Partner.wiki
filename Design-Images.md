@@ -7,3 +7,6 @@
 
 ### Login/Register Menus
 ![](https://farm2.staticflickr.com/1544/24934258262_da34028589_b.jpg)
+
+### Pattern Library Page
+![](https://farm2.staticflickr.com/1694/24440530804_6014df6a60.jpg)
