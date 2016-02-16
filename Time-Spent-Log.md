@@ -11,3 +11,4 @@
 - 02/13/16: 2:30 Finishing pattern set up and preview for upload into database.
 - 02/14/16: 5 hours Working on database upload code.
 - 02/15/16: 15 mins creating login/register screens and learning about Servlets.
+- 02/16/16: 45 mins learning about JSPs, designing web images
