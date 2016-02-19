@@ -12,3 +12,4 @@
 - 02/14/16: 5 hours Working on database upload code.
 - 02/15/16: 15 mins creating login/register screens and learning about Servlets.
 - 02/16/16: 45 mins learning about JSPs, designing web images
+- 02/19/16: 5:00
