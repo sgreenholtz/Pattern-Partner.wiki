@@ -13,3 +13,4 @@
 - 02/15/16: 15 mins creating login/register screens and learning about Servlets.
 - 02/16/16: 45 mins learning about JSPs, designing web images
 - 02/19/16: 1.5 hours reconfiguring workspace for web development and importing JSPs from Cloud 9 server
+- 02/20/16: 1 hour installing and configuring Tomcat for Intellij
