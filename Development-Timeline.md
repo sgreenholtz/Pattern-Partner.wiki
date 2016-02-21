@@ -4,7 +4,7 @@ Week | Done | Goals
 2/01 | Y | Download IDE; Draft weekly development goals; Mock-up UI 
 2/08 | Y | Code to read in a txt file and save to a library folder and write a txt file breaking out rows
 2/15 | Y | Set up database
-2/22 | N | Set up server; Code for user login and registration
+2/22 | Y | Set up server; Code for user login and registration
 2/22 | N | Code for user interface version of loading in a file
 2/29 | N | Code to display the txt file to user (user interface)
 2/29 | N | Code for handling image retrieval and saving
