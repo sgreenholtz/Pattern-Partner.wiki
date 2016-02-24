@@ -15,3 +15,4 @@
 - 02/19/16: 1.5 hours reconfiguring workspace for web development and importing JSPs from Cloud 9 server
 - 02/20/16: 1 hour installing and configuring Tomcat for Intellij. 3 hours implementing login and register scripts. 30 mins trying to get sessions to work (unsuccessfully)
 - 02/21/16: 1 hour configuring sessions. 1 hour working on file handling
+- 02/22/16: 8:30
