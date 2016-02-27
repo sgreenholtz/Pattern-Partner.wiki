@@ -17,3 +17,4 @@
 - 02/21/16: 1 hour configuring sessions. 1 hour working on file handling
 - 02/22/16: 1:30 trying to configure OpenShift for web hosting
 - 02/26/16: 2 hours implementing File Upload
+- 02/27/16: 6:10
