@@ -1,5 +1,4 @@
 ## Log of time spent on specific parts of this project.
-
 - 01/24/16: 30 mins researching reference websites for future parts of the application
 - 01/26/16: 30 mins laying out draft development timeline
 - 01/30/16: 3 hours setting up Intellij, UI mock up
@@ -18,3 +17,4 @@
 - 02/22/16: 1:30 trying to configure OpenShift for web hosting
 - 02/26/16: 2 hours implementing File Upload
 - 02/27/16: 2:30 working on display and highlight of uploaded pattern
+#### Running Total: 35.5 hours
