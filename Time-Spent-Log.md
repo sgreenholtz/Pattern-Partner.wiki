@@ -17,6 +17,6 @@
 - 02/22/16: 1:30 trying to configure OpenShift for web hosting
 - 02/26/16: 2 hours implementing File Upload
 - 02/27/16: 2:30 working on display and highlight of uploaded pattern
-- 02/28/16: 1:30 working on OpenShift deployment. 7:44
+- 02/28/16: 1:30 working on OpenShift deployment. 2 hours attempting AJAX implement for pattern upload highlight
 
-#### Running Total: 37 hours
+#### Running Total: 39 hours
