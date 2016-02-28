@@ -17,5 +17,6 @@
 - 02/22/16: 1:30 trying to configure OpenShift for web hosting
 - 02/26/16: 2 hours implementing File Upload
 - 02/27/16: 2:30 working on display and highlight of uploaded pattern
+- 02/28/16: 6:18
 
 #### Running Total: 35.5 hours
