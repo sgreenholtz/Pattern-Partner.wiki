@@ -18,6 +18,6 @@
 - 02/26/16: 2 hours implementing File Upload
 - 02/27/16: 2:30 working on display and highlight of uploaded pattern
 - 02/28/16: 1:30 working on OpenShift deployment. 2 hours attempting AJAX implement for pattern upload highlight
-- 03/01/16: 7:56
+- 03/01/16: 2 hours working on OpenShift deployment and pattern upload highlighting
 
-#### Running Total: 39 hours
+#### Running Total: 41 hours
