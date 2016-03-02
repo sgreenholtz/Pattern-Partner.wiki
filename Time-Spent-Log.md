@@ -19,5 +19,6 @@
 - 02/27/16: 2:30 working on display and highlight of uploaded pattern
 - 02/28/16: 1:30 working on OpenShift deployment. 2 hours attempting AJAX implement for pattern upload highlight
 - 03/01/16: 2 hours working on OpenShift deployment and pattern upload highlighting
+- 03/02/16: 15 minutes writing javax.script Javascript handler code
 
-#### Running Total: 41 hours
+#### Running Total: 41.25 hours
