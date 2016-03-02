@@ -18,6 +18,7 @@
 * [Sample Login JSP Code] (http://www.javaknowledge.info/login-and-registration-example-in-jsp-with-session/)
 * [FileUpload Package] (https://commons.apache.org/proper/commons-fileupload/using.html)
 * [W3Schools AJAX] (http://www.w3schools.com/ajax/)
+* [Javax Script from IBM] (http://www.ibm.com/developerworks/library/j-javascripting1/)
 
 ##### Patterns
 * [Earbud Pouch by Mary Keenan Knits] (http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf)
