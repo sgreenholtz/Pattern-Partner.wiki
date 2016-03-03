@@ -19,6 +19,7 @@
 * [FileUpload Package] (https://commons.apache.org/proper/commons-fileupload/using.html)
 * [W3Schools AJAX] (http://www.w3schools.com/ajax/)
 * [Javax Script from IBM] (http://www.ibm.com/developerworks/library/j-javascripting1/)
+* [Rhino Documentation] (https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Rhino/Documentation)
 
 ##### Patterns
 * [Earbud Pouch by Mary Keenan Knits] (http://www.marykeenanknits.com/earbudpouchbymarykeenanknits.pdf)
