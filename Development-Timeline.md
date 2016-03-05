@@ -7,10 +7,10 @@ Week | Done | Goals
 2/22 | Y | Set up server; Code for user login and registration
 2/29 | N | Code for user interface version of loading in a file
 2/29 | N | Code to display the txt file to user (user interface)
-2/29 | N | Code for handling image retrieval and saving
+2/29 | N | Set up web server; Deploy application on server. 
 3/07 | N | Code for user interface of choosing a file from the library
 3/14 | N | Integrate PDF reading library to read in a PDF and write out a clean txt file
-3/21 | N | Set up web server; Deploy application on server
+3/21 | N | Code for handling image retrieval and saving
 3/28 | N | Code for saving and highlighting current row
 4/04 | N | Code for repeat counter widget
 4/11 | N | Beta testing and design and code improvements
