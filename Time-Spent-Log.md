@@ -21,6 +21,6 @@
 - 03/01/16: 2 hours working on OpenShift deployment and pattern upload highlighting
 - 03/02/16: 15 minutes writing javax.script Javascript handler code
 - 03/03/16: 3.5 hours trying out Rhino, javax.script, and now hidden form for saving row id from javascript to java
-- 03/05/16: 30 mins finalizing pattern upload highlight. 15 mins deploying successfully to OpenShift. 45 mins working on upload code
+- 03/05/16: 30 mins finalizing pattern upload highlight. 15 mins deploying successfully to OpenShift. 45 mins working on upload code. 4:04
 
 #### Running Total: 45.25 hours
