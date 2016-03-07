@@ -25,4 +25,4 @@
 - 03/06/16: 1 hour 15 minutes updating Open Shift database configuration and adding a Properties file for database login code and highlighting class names. 1.75 hours working on view code. 30 mins on PDF handling
 - 03/07/16: 1 hour working on PDF handling
 
-#### Running Total: 450.5 hours
+#### Running Total: 50.5 hours
