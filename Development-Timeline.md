@@ -6,8 +6,8 @@ Week | Done | Goals
 2/15 | Y | Set up database
 2/22 | Y | Set up server; Code for user login and registration
 2/29 | Y | Code for user interface version of loading in a file
-2/29 | N | Code to display the txt file to user (user interface)
 2/29 | Y | Set up web server; Deploy application on server. 
+3/07 | N | Code to display the txt file to user (user interface)
 3/07 | N | Code for user interface of choosing a file from the library
 3/14 | N | Integrate PDF reading library to read in a PDF and write out a clean txt file
 3/21 | N | Code for handling image retrieval and saving
