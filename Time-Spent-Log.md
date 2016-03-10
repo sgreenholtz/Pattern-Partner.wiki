@@ -25,5 +25,6 @@
 - 03/06/16: 1 hour 15 minutes updating Open Shift database configuration and adding a Properties file for database login code and highlighting class names. 1.75 hours working on view code. 30 mins on PDF handling
 - 03/07/16: 1 hour working on PDF handling
 - 03/08/16: 1.5 hr loading application into root context and adding custom domain. 30 mins fixing database insert error
+- 03/09/16: 9:17
 
 #### Running Total: 52.5 hours
