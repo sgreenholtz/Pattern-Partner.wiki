@@ -26,6 +26,6 @@
 - 03/07/16: 1 hour working on PDF handling
 - 03/08/16: 1.5 hr loading application into root context and adding custom domain. 30 mins fixing database insert error
 - 03/09/16: 15 mins trying to get custom domain to point to application, 15 mins working on FileUploaderStream
-- 03/12/16: 2 hours working on database errors
+- 03/12/16: 2 hours working on database errors. 1:01
 
 #### Running Total: 55 hours
