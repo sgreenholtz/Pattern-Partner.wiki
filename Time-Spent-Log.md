@@ -28,6 +28,6 @@
 - 03/09/16: 15 mins trying to get custom domain to point to application, 15 mins working on FileUploaderStream
 - 03/12/16: 2.5 hours working on database errors. 30 minutes working on view pattern page
 - 03/15/16: 1 hour working on View Pattern page
-- 03/16/16: 1 hour finishing View Pattern page, 1 hour working on PDF parsing
+- 03/16/16: 1 hour finishing View Pattern page, 1.5 hours working on PDF parsing
 
-#### Running Total: 59 hours
+#### Running Total: 59.5 hours
