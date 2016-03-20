@@ -29,6 +29,6 @@
 - 03/12/16: 2.5 hours working on database errors. 30 minutes working on view pattern page
 - 03/15/16: 1 hour working on View Pattern page
 - 03/16/16: 1 hour finishing View Pattern page, 1.5 hours working on PDF parsing
-- 03/20/16: 4:26
+- 03/20/16: 30 mins working on PDF parsing
 
-#### Running Total: 59.5 hours
+#### Running Total: 60 hours
