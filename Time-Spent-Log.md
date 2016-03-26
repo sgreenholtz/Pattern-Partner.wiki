@@ -31,5 +31,6 @@
 - 03/16/16: 1 hour finishing View Pattern page, 1.5 hours working on PDF parsing
 - 03/20/16: 30 mins working on PDF parsing
 - 03/25/16: 30 mins working on PDF parsing
+- 03/26/16: 7:06
 
 #### Running Total: 60.5 hours
