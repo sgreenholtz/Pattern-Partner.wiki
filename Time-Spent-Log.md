@@ -32,5 +32,6 @@
 - 03/20/16: 30 mins working on PDF parsing
 - 03/25/16: 30 mins working on PDF parsing
 - 03/26/16: 1 hour finishing PDF parsing! 30 minutes working on highlighting
+- 03/27/16: 10:27
 
 #### Running Total: 62 hours
