@@ -33,5 +33,6 @@
 - 03/25/16: 30 mins working on PDF parsing
 - 03/26/16: 1 hour finishing PDF parsing! 30 minutes working on highlighting
 - 03/27/16: 30 mins combining separate PatternRows tables into one
+- 03/31/16: 5:28
 
 #### Running Total: 62.5 hours
