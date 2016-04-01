@@ -34,5 +34,8 @@
 - 03/26/16: 1 hour finishing PDF parsing! 30 minutes working on highlighting
 - 03/27/16: 30 mins combining separate PatternRows tables into one
 - 03/31/16: 1 hour fixing errors on the save active row page. 30 minutes testing multi select table
+to do:
+- ability to edit the title of a pattern after saved
+- automatically highlight a line if it starts with "row" or "round"
 
 #### Running Total: 64 hours
