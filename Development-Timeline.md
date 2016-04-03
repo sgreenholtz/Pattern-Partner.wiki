@@ -12,6 +12,5 @@ Week | Done | Goals
 3/14 | Y | Integrate PDF reading library to read in a PDF and write out a clean txt file
 3/28 | N | Code for handling image retrieval and saving
 4/04 | N | Code for saving and highlighting current row
-
-...
+... | ... | ...
 4/25 | N | Assemble and practice presentation
