@@ -10,9 +10,8 @@ Week | Done | Goals
 3/07 | Y | Code to display the txt file to user (user interface)
 3/07 | Y | Code for user interface of choosing a file from the library
 3/14 | Y | Integrate PDF reading library to read in a PDF and write out a clean txt file
-3/21 | N | Code for handling image retrieval and saving
-3/28 | N | Code for saving and highlighting current row
-4/04 | N | Code for repeat counter widget
-4/11 | N | Beta testing and design and code improvements
-4/18 | N | Week unplanned for unforeseen issues and extra time needed
+3/28 | N | Code for handling image retrieval and saving
+4/04 | N | Code for saving and highlighting current row
+
+...
 4/25 | N | Assemble and practice presentation
