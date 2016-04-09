@@ -35,6 +35,6 @@
 - 03/27/16: 30 mins combining separate PatternRows tables into one
 - 03/31/16: 1 hour fixing errors on the save active row page. 30 minutes testing multi select table
 - 04/03/16: 1 hour adding code to update a pattern title. 1 hour adding FAQ and Comments page and sending comments servlet. 2.5 hours on comment page.
-- 04/09/16: 45 minutes adding automatically highlight a line if it starts with "row" or "round". 45 minutes reformatting pattern library for smaller screens
+- 04/09/16: 45 minutes adding automatically highlight a line if it starts with "row" or "round". 45 minutes reformatting pattern library for smaller screens.
 
 #### Running Total: 70 hours
