@@ -38,6 +38,6 @@
 - 04/09/16: 45 minutes adding automatically highlight a line if it starts with "row" or "round". 45 minutes reformatting pattern library for smaller screens.
 - 04/10/16: 1.5 hours creating video tutorial. 1 hour working on highlighting
 - 04/15/16: 2 hours playing with applets as a possible way to do the repeat counter.
-- 04/16/16: 1 hour writing delete and download servlets
+- 04/16/16: 1 hour writing delete and download servlets. 3:21
 
 #### Running Total: 75.5 hours
