@@ -37,5 +37,7 @@
 - 04/03/16: 1 hour adding code to update a pattern title. 1 hour adding FAQ and Comments page and sending comments servlet. 2.5 hours on comment page.
 - 04/09/16: 45 minutes adding automatically highlight a line if it starts with "row" or "round". 45 minutes reformatting pattern library for smaller screens.
 - 04/10/16: 1.5 hours creating video tutorial. 1 hour working on highlighting
+- 04/15/16: 2 hours playing with applets as a possible way to do the repeat counter.
+view-source:http://www.pixeldustindustries.com/rowcounter.htm
 
-#### Running Total: 72.5 hours
+#### Running Total: 74.5 hours
