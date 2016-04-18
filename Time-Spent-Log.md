@@ -39,6 +39,6 @@
 - 04/10/16: 1.5 hours creating video tutorial. 1 hour working on highlighting
 - 04/15/16: 2 hours playing with applets as a possible way to do the repeat counter.
 - 04/16/16: 2 hours writing delete and download servlets.
-- 04/17/16: 1.5 hours writing delete and download servlets. 8:00
+- 04/17/16: 1.5 hours writing delete and download servlets. 1 hour adding PreparedStatements and a "select all rows" button
 
-#### Running Total: 78 hours
+#### Running Total: 79 hours
