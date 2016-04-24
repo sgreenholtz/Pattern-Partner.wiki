@@ -12,5 +12,5 @@ Week | Done | Goals
 3/14 | Y | Integrate PDF reading library to read in a PDF and write out a clean txt file
 4/04 | Y | Code for saving and highlighting current row
 4/11 | Y | Download and delete
-4/18 | N | Counter widget
+4/18 | Y | Counter widget
 4/25 | N | Assemble and practice presentation
