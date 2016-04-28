@@ -42,5 +42,6 @@
 - 04/17/16: 1.5 hours writing delete and download servlets. 1 hour adding PreparedStatements and a "select all rows" button
 - 04/23/16: 2 hours adding row repeat buttons. 
 - 04/24/16: 2 hours writing script to make repeat work.
+- 04/28/16: 45 minutes working on the presentation.
 
-#### Running Total: 83 hours
+#### Running Total: 83.75 hours
