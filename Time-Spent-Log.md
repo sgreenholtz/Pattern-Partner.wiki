@@ -43,6 +43,6 @@
 - 04/23/16: 2 hours adding row repeat buttons. 
 - 04/24/16: 2 hours writing script to make repeat work.
 - 04/28/16: 45 minutes working on the presentation.
-- 04/30/16: 45 minutes working on the presentation. 12:41
+- 04/30/16: 45 minutes working on the presentation. 15 minutes fixing an SQL error. 1:03
 
-#### Running Total: 84.5 hours
+#### Running Total: 84.75 hours
