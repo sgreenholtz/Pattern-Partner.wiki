@@ -44,5 +44,6 @@
 - 04/24/16: 2 hours writing script to make repeat work.
 - 04/28/16: 45 minutes working on the presentation.
 - 04/30/16: 1 hour 45 minutes working on the presentation. 15 minutes fixing an SQL error. 
+- 05/01/16: 4:06
 
 #### Running Total: 85.75 hours
