@@ -19,9 +19,8 @@ instructions: ["row 1...", "row 2..."]
 #### User Table
 Information about where the user is in the pattern works well as a table, because the data changes frequently
 
-| UserTable | |
-|---------|--|
-| User ID | PK |
-| Pattern ID | FK |
-| ActiveRow | |
-| Repeat | |
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
