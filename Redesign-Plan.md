@@ -25,3 +25,23 @@ Information about where the user is in the pattern works well as a table, becaus
 | PatternID  | FK  |
 | ActiveRow  |   |
 | Repeat |   |
+
+### Features
+#### Images
+* pull all images from file/website
+* allow user to pick 1 image for the top and # images to put throughout
+* link images in the body to a specific line
+
+#### Web Scraping
+* use JSoup to scrape all the data from a website
+
+#### Click and Drag
+* using [JQuery-UI](https://jqueryui.com/selectable/), allow users to click and drag to select lines
+
+#### JSON Data
+* replace current client side code with JSON processing
+* connect server and client with JSON
+* Spring Boot?
+
+#### Text Edit Embedded
+* embed a text editor inside the site rather than having to download and re-upload reformatted text
