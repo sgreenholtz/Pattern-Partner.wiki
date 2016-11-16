@@ -1,0 +1,1 @@
+&copy; Sebastian Greenholtz, 2016
